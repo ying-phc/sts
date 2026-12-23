@@ -1,0 +1,18 @@
+{
+  "server": {
+    "domain": "d.yingify.cv",
+    "public_key": "5b3fd828290559e8d4c2355732f01153295ab8f88da5511830611be05d114a49"
+  },
+  "account": {
+    "username": "test1",
+    "password": "kJdfa6qPV6v9GLbf"
+  },
+  "connection": {
+    "dns": "system",
+    "record": "auto",
+    "startup_timeout": 60
+  },
+  "proxy": {
+    "socks5": "127.0.0.1:11080"
+  }
+}
