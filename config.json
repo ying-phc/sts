@@ -8,7 +8,7 @@
     "password": "kJdfa6qPV6v9GLbf"
   },
   "connection": {
-    "dns": "system",
+    "dns": "121.54.70.131",
     "record": "auto",
     "startup_timeout": 60
   },
