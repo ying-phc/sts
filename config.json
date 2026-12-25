@@ -1,11 +1,11 @@
 {
   "server": {
     "domain": "d.yingify.cv",
-    "public_key": "5b3fd828290559e8d4c2355732f01153295ab8f88da5511830611be05d114a49"
+    "public_key": "bcf734f30c6cc5b74afd78afccdd046a5c7d9af30cb0a81f053918c094979f75"
   },
   "account": {
-    "username": "test1",
-    "password": "kJdfa6qPV6v9GLbf"
+    "username": "phc-ying",
+    "password": "9iVKM8MS2GCX8mhV"
   },
   "connection": {
     "dns": "121.54.70.131",
